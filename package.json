@@ -1,0 +1,13 @@
+{
+  "name": "will-you-be-my-valentine",
+  "version": "1.0.0",
+  "description": "A fun valentine's day website",
+  "scripts": {
+    "dev": "npx http-server . -p 8080 -o",
+    "start": "npx http-server . -p 8080 -o"
+  },
+  "keywords": ["valentine", "website"],
+  "author": "",
+  "license": "MIT"
+}
+
